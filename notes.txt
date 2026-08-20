@@ -1,0 +1,5 @@
+in Parallel Workflow:
+
+the  parallel nodes shall only return the values that they are updating and not the whle state
+It is nature of langgraph to collect the output from all the parallel nodes and then merge that
+into the collective state it has and passing on the into the next state! 
